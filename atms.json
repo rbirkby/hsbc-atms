@@ -1,7 +1,7 @@
 {
   "meta": {
-    "LastUpdated": "2026-11-19T12:29:56.988Z",
-    "TotalResults": 1212,
+    "LastUpdated": "2026-12-07T12:04:16.434Z",
+    "TotalResults": 1215,
     "Agreement": "Use of the APIs and any related data will be subject to the terms of the Open Licence and subject to terms and conditions",
     "License": "https://www.openbanking.org.uk/open-licence",
     "TermsOfUse": "https://www.openbanking.org.uk/terms"
@@ -14181,6 +14181,48 @@
               }
             },
             {
+              "Identification": "M01M1081",
+              "SupportedLanguages": [
+                "en",
+                "fr",
+                "es",
+                "de"
+              ],
+              "ATMServices": [
+                "CashWithdrawal",
+                "PINChange",
+                "PINActivation",
+                "PINUnblock",
+                "Balance",
+                "MiniStatement",
+                "ChequeDeposits",
+                "CashDeposits"
+              ],
+              "SupportedCurrencies": [
+                "GBP"
+              ],
+              "Branch": {
+                "Identification": "402433"
+              },
+              "Location": {
+                "Site": {
+                  "Name": "HORSHAM"
+                },
+                "PostalAddress": {
+                  "StreetName": "6 West Street",
+                  "TownName": "Horsham",
+                  "Country": "GB",
+                  "PostCode": "RH12 1PE",
+                  "GeoLocation": {
+                    "GeographicCoordinates": {
+                      "Latitude": "51.062374",
+                      "Longitude": "-0.32975"
+                    }
+                  }
+                }
+              }
+            },
+            {
               "Identification": "M01M1085",
               "SupportedLanguages": [
                 "en",
@@ -26719,6 +26761,48 @@
               }
             },
             {
+              "Identification": "M02M1082",
+              "SupportedLanguages": [
+                "en",
+                "fr",
+                "es",
+                "de"
+              ],
+              "ATMServices": [
+                "CashWithdrawal",
+                "PINChange",
+                "PINActivation",
+                "PINUnblock",
+                "Balance",
+                "MiniStatement",
+                "ChequeDeposits",
+                "CashDeposits"
+              ],
+              "SupportedCurrencies": [
+                "GBP"
+              ],
+              "Branch": {
+                "Identification": "402433"
+              },
+              "Location": {
+                "Site": {
+                  "Name": "HORSHAM"
+                },
+                "PostalAddress": {
+                  "StreetName": "6 West Street",
+                  "TownName": "Horsham",
+                  "Country": "GB",
+                  "PostCode": "RH12 1PE",
+                  "GeoLocation": {
+                    "GeographicCoordinates": {
+                      "Latitude": "51.062374",
+                      "Longitude": "-0.32975"
+                    }
+                  }
+                }
+              }
+            },
+            {
               "Identification": "M02M1086",
               "SupportedLanguages": [
                 "en",
@@ -36854,6 +36938,48 @@
                     "GeographicCoordinates": {
                       "Latitude": "51.508926",
                       "Longitude": "-0.593676"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "Identification": "M03M1083",
+              "SupportedLanguages": [
+                "en",
+                "fr",
+                "es",
+                "de"
+              ],
+              "ATMServices": [
+                "CashWithdrawal",
+                "PINChange",
+                "PINActivation",
+                "PINUnblock",
+                "Balance",
+                "MiniStatement",
+                "ChequeDeposits",
+                "CashDeposits"
+              ],
+              "SupportedCurrencies": [
+                "GBP"
+              ],
+              "Branch": {
+                "Identification": "402433"
+              },
+              "Location": {
+                "Site": {
+                  "Name": "HORSHAM"
+                },
+                "PostalAddress": {
+                  "StreetName": "6 West Street",
+                  "TownName": "Horsham",
+                  "Country": "GB",
+                  "PostCode": "RH12 1PE",
+                  "GeoLocation": {
+                    "GeographicCoordinates": {
+                      "Latitude": "51.062374",
+                      "Longitude": "-0.32975"
                     }
                   }
                 }
