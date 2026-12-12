@@ -1,7 +1,7 @@
 {
   "meta": {
-    "LastUpdated": "2026-12-07T12:04:16.434Z",
-    "TotalResults": 1215,
+    "LastUpdated": "2026-12-11T11:13:46.649Z",
+    "TotalResults": 1209,
     "Agreement": "Use of the APIs and any related data will be subject to the terms of the Open Licence and subject to terms and conditions",
     "License": "https://www.openbanking.org.uk/open-licence",
     "TermsOfUse": "https://www.openbanking.org.uk/terms"
@@ -6984,46 +6984,6 @@
                     "GeographicCoordinates": {
                       "Latitude": "53.319614",
                       "Longitude": "-3.490798"
-                    }
-                  }
-                }
-              }
-            },
-            {
-              "Identification": "A25A1764",
-              "SupportedLanguages": [
-                "en",
-                "fr",
-                "es",
-                "de"
-              ],
-              "ATMServices": [
-                "CashWithdrawal",
-                "PINChange",
-                "PINActivation",
-                "PINUnblock",
-                "Balance",
-                "MiniStatement"
-              ],
-              "SupportedCurrencies": [
-                "GBP"
-              ],
-              "Branch": {
-                "Identification": "402055"
-              },
-              "Location": {
-                "Site": {
-                  "Name": "BELFAST ROYAL AVENUE"
-                },
-                "PostalAddress": {
-                  "StreetName": "25 - 29 Royal Avenue",
-                  "TownName": "Belfast",
-                  "Country": "GB",
-                  "PostCode": "BT1 1FB",
-                  "GeoLocation": {
-                    "GeographicCoordinates": {
-                      "Latitude": "54.599335",
-                      "Longitude": "-5.929947"
                     }
                   }
                 }
@@ -19395,48 +19355,6 @@
                     "GeographicCoordinates": {
                       "Latitude": "52.954102",
                       "Longitude": "-1.14727"
-                    }
-                  }
-                }
-              }
-            },
-            {
-              "Identification": "M01M1759",
-              "SupportedLanguages": [
-                "en",
-                "fr",
-                "es",
-                "de"
-              ],
-              "ATMServices": [
-                "CashWithdrawal",
-                "PINChange",
-                "PINActivation",
-                "PINUnblock",
-                "Balance",
-                "MiniStatement",
-                "ChequeDeposits",
-                "CashDeposits"
-              ],
-              "SupportedCurrencies": [
-                "GBP"
-              ],
-              "Branch": {
-                "Identification": "402055"
-              },
-              "Location": {
-                "Site": {
-                  "Name": "BELFAST ROYAL AVENUE"
-                },
-                "PostalAddress": {
-                  "StreetName": "25 - 29 Royal Avenue",
-                  "TownName": "Belfast",
-                  "Country": "GB",
-                  "PostCode": "BT1 1FB",
-                  "GeoLocation": {
-                    "GeographicCoordinates": {
-                      "Latitude": "54.599335",
-                      "Longitude": "-5.929947"
                     }
                   }
                 }
@@ -31937,48 +31855,6 @@
               }
             },
             {
-              "Identification": "M02M1760",
-              "SupportedLanguages": [
-                "en",
-                "fr",
-                "es",
-                "de"
-              ],
-              "ATMServices": [
-                "CashWithdrawal",
-                "PINChange",
-                "PINActivation",
-                "PINUnblock",
-                "Balance",
-                "MiniStatement",
-                "ChequeDeposits",
-                "CashDeposits"
-              ],
-              "SupportedCurrencies": [
-                "GBP"
-              ],
-              "Branch": {
-                "Identification": "402055"
-              },
-              "Location": {
-                "Site": {
-                  "Name": "BELFAST ROYAL AVENUE"
-                },
-                "PostalAddress": {
-                  "StreetName": "25 - 29 Royal Avenue",
-                  "TownName": "Belfast",
-                  "Country": "GB",
-                  "PostCode": "BT1 1FB",
-                  "GeoLocation": {
-                    "GeographicCoordinates": {
-                      "Latitude": "54.599335",
-                      "Longitude": "-5.929947"
-                    }
-                  }
-                }
-              }
-            },
-            {
               "Identification": "M02M1769",
               "SupportedLanguages": [
                 "en",
@@ -40770,48 +40646,6 @@
               }
             },
             {
-              "Identification": "M03M1761",
-              "SupportedLanguages": [
-                "en",
-                "fr",
-                "es",
-                "de"
-              ],
-              "ATMServices": [
-                "CashWithdrawal",
-                "PINChange",
-                "PINActivation",
-                "PINUnblock",
-                "Balance",
-                "MiniStatement",
-                "ChequeDeposits",
-                "CashDeposits"
-              ],
-              "SupportedCurrencies": [
-                "GBP"
-              ],
-              "Branch": {
-                "Identification": "402055"
-              },
-              "Location": {
-                "Site": {
-                  "Name": "BELFAST ROYAL AVENUE"
-                },
-                "PostalAddress": {
-                  "StreetName": "25 - 29 Royal Avenue",
-                  "TownName": "Belfast",
-                  "Country": "GB",
-                  "PostCode": "BT1 1FB",
-                  "GeoLocation": {
-                    "GeographicCoordinates": {
-                      "Latitude": "54.599335",
-                      "Longitude": "-5.929947"
-                    }
-                  }
-                }
-              }
-            },
-            {
               "Identification": "M03M1770",
               "SupportedLanguages": [
                 "en",
@@ -45985,48 +45819,6 @@
               }
             },
             {
-              "Identification": "M04M1762",
-              "SupportedLanguages": [
-                "en",
-                "fr",
-                "es",
-                "de"
-              ],
-              "ATMServices": [
-                "CashWithdrawal",
-                "PINChange",
-                "PINActivation",
-                "PINUnblock",
-                "Balance",
-                "MiniStatement",
-                "ChequeDeposits",
-                "CashDeposits"
-              ],
-              "SupportedCurrencies": [
-                "GBP"
-              ],
-              "Branch": {
-                "Identification": "402055"
-              },
-              "Location": {
-                "Site": {
-                  "Name": "BELFAST ROYAL AVENUE"
-                },
-                "PostalAddress": {
-                  "StreetName": "25 - 29 Royal Avenue",
-                  "TownName": "Belfast",
-                  "Country": "GB",
-                  "PostCode": "BT1 1FB",
-                  "GeoLocation": {
-                    "GeographicCoordinates": {
-                      "Latitude": "54.599335",
-                      "Longitude": "-5.929947"
-                    }
-                  }
-                }
-              }
-            },
-            {
               "Identification": "M04M1771",
               "SupportedLanguages": [
                 "en",
@@ -48670,48 +48462,6 @@
                     "GeographicCoordinates": {
                       "Latitude": "52.954102",
                       "Longitude": "-1.14727"
-                    }
-                  }
-                }
-              }
-            },
-            {
-              "Identification": "M05M1763",
-              "SupportedLanguages": [
-                "en",
-                "fr",
-                "es",
-                "de"
-              ],
-              "ATMServices": [
-                "CashWithdrawal",
-                "PINChange",
-                "PINActivation",
-                "PINUnblock",
-                "Balance",
-                "MiniStatement",
-                "ChequeDeposits",
-                "CashDeposits"
-              ],
-              "SupportedCurrencies": [
-                "GBP"
-              ],
-              "Branch": {
-                "Identification": "402055"
-              },
-              "Location": {
-                "Site": {
-                  "Name": "BELFAST ROYAL AVENUE"
-                },
-                "PostalAddress": {
-                  "StreetName": "25 - 29 Royal Avenue",
-                  "TownName": "Belfast",
-                  "Country": "GB",
-                  "PostCode": "BT1 1FB",
-                  "GeoLocation": {
-                    "GeographicCoordinates": {
-                      "Latitude": "54.599335",
-                      "Longitude": "-5.929947"
                     }
                   }
                 }
