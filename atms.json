@@ -1,7 +1,7 @@
 {
   "meta": {
-    "LastUpdated": "2026-12-11T11:13:46.548Z",
-    "TotalResults": 1209,
+    "LastUpdated": "2026-12-15T11:30:43.314Z",
+    "TotalResults": 1214,
     "Agreement": "Use of the APIs and any related data will be subject to the terms of the Open Licence and subject to terms and conditions",
     "License": "https://www.openbanking.org.uk/open-licence",
     "TermsOfUse": "https://www.openbanking.org.uk/terms"
@@ -19530,6 +19530,48 @@
               }
             },
             {
+              "Identification": "M01M1808",
+              "SupportedLanguages": [
+                "en",
+                "fr",
+                "es",
+                "de"
+              ],
+              "ATMServices": [
+                "CashWithdrawal",
+                "PINChange",
+                "PINActivation",
+                "PINUnblock",
+                "Balance",
+                "MiniStatement",
+                "ChequeDeposits",
+                "CashDeposits"
+              ],
+              "SupportedCurrencies": [
+                "GBP"
+              ],
+              "Branch": {
+                "Identification": "402055"
+              },
+              "Location": {
+                "Site": {
+                  "Name": "BELFAST"
+                },
+                "PostalAddress": {
+                  "StreetName": "36-38 Donegall Place",
+                  "TownName": "Belfast",
+                  "Country": "GB",
+                  "PostCode": "BT1 5BB",
+                  "GeoLocation": {
+                    "GeographicCoordinates": {
+                      "Latitude": "54.59836881",
+                      "Longitude": "-5.92992018"
+                    }
+                  }
+                }
+              }
+            },
+            {
               "Identification": "M01R0687",
               "SupportedLanguages": [
                 "en",
@@ -32066,6 +32108,48 @@
               }
             },
             {
+              "Identification": "M02M1809",
+              "SupportedLanguages": [
+                "en",
+                "fr",
+                "es",
+                "de"
+              ],
+              "ATMServices": [
+                "CashWithdrawal",
+                "PINChange",
+                "PINActivation",
+                "PINUnblock",
+                "Balance",
+                "MiniStatement",
+                "ChequeDeposits",
+                "CashDeposits"
+              ],
+              "SupportedCurrencies": [
+                "GBP"
+              ],
+              "Branch": {
+                "Identification": "402055"
+              },
+              "Location": {
+                "Site": {
+                  "Name": "BELFAST"
+                },
+                "PostalAddress": {
+                  "StreetName": "36-38 Donegall Place",
+                  "TownName": "Belfast",
+                  "Country": "GB",
+                  "PostCode": "BT1 5BB",
+                  "GeoLocation": {
+                    "GeographicCoordinates": {
+                      "Latitude": "54.59836881",
+                      "Longitude": "-5.92992018"
+                    }
+                  }
+                }
+              }
+            },
+            {
               "Identification": "M03M0004",
               "SupportedLanguages": [
                 "en",
@@ -40857,6 +40941,48 @@
               }
             },
             {
+              "Identification": "M03M1810",
+              "SupportedLanguages": [
+                "en",
+                "fr",
+                "es",
+                "de"
+              ],
+              "ATMServices": [
+                "CashWithdrawal",
+                "PINChange",
+                "PINActivation",
+                "PINUnblock",
+                "Balance",
+                "MiniStatement",
+                "ChequeDeposits",
+                "CashDeposits"
+              ],
+              "SupportedCurrencies": [
+                "GBP"
+              ],
+              "Branch": {
+                "Identification": "402055"
+              },
+              "Location": {
+                "Site": {
+                  "Name": "BELFAST"
+                },
+                "PostalAddress": {
+                  "StreetName": "36-38 Donegall Place",
+                  "TownName": "Belfast",
+                  "Country": "GB",
+                  "PostCode": "BT1 5BB",
+                  "GeoLocation": {
+                    "GeographicCoordinates": {
+                      "Latitude": "54.59836881",
+                      "Longitude": "-5.92992018"
+                    }
+                  }
+                }
+              }
+            },
+            {
               "Identification": "M04M0010",
               "SupportedLanguages": [
                 "en",
@@ -45945,6 +46071,48 @@
               }
             },
             {
+              "Identification": "M04M1811",
+              "SupportedLanguages": [
+                "en",
+                "fr",
+                "es",
+                "de"
+              ],
+              "ATMServices": [
+                "CashWithdrawal",
+                "PINChange",
+                "PINActivation",
+                "PINUnblock",
+                "Balance",
+                "MiniStatement",
+                "ChequeDeposits",
+                "CashDeposits"
+              ],
+              "SupportedCurrencies": [
+                "GBP"
+              ],
+              "Branch": {
+                "Identification": "402055"
+              },
+              "Location": {
+                "Site": {
+                  "Name": "BELFAST"
+                },
+                "PostalAddress": {
+                  "StreetName": "36-38 Donegall Place",
+                  "TownName": "Belfast",
+                  "Country": "GB",
+                  "PostCode": "BT1 5BB",
+                  "GeoLocation": {
+                    "GeographicCoordinates": {
+                      "Latitude": "54.59836881",
+                      "Longitude": "-5.92992018"
+                    }
+                  }
+                }
+              }
+            },
+            {
               "Identification": "M05M0199",
               "SupportedLanguages": [
                 "en",
@@ -48672,6 +48840,48 @@
                     "GeographicCoordinates": {
                       "Latitude": "55.858501",
                       "Longitude": "-4.254375"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "Identification": "M05M1812",
+              "SupportedLanguages": [
+                "en",
+                "fr",
+                "es",
+                "de"
+              ],
+              "ATMServices": [
+                "CashWithdrawal",
+                "PINChange",
+                "PINActivation",
+                "PINUnblock",
+                "Balance",
+                "MiniStatement",
+                "ChequeDeposits",
+                "CashDeposits"
+              ],
+              "SupportedCurrencies": [
+                "GBP"
+              ],
+              "Branch": {
+                "Identification": "402055"
+              },
+              "Location": {
+                "Site": {
+                  "Name": "BELFAST"
+                },
+                "PostalAddress": {
+                  "StreetName": "36-38 Donegall Place",
+                  "TownName": "Belfast",
+                  "Country": "GB",
+                  "PostCode": "BT1 5BB",
+                  "GeoLocation": {
+                    "GeographicCoordinates": {
+                      "Latitude": "54.59836881",
+                      "Longitude": "-5.92992018"
                     }
                   }
                 }
